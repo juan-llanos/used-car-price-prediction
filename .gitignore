@@ -1,0 +1,29 @@
+# Scraped listings, raw and processed (they belong to the source sites)
+data/raw/
+data/processed/
+
+# Trained models (Notebook 04 regenerates them); the two final ones are kept for the app
+models/*
+!models/*_best_model.joblib
+
+# Old versions kept locally
+notebooks/anteriores notebooks/
+
+# Jupyter and Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Environment and editor
+.env
+.venv/
+.vscode/
+
+# OS and cloud-sync files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.gdoc
+*.gsheet
+
+.pytest_cache/
