@@ -1,5 +1,7 @@
 # Used Vehicle Price Prediction (Colombia)
 
+**[Try the live app](https://used-car-price-colombia.streamlit.app)**: estimate the asking price of a used car or motorcycle in Colombia (interface in Spanish).
+
 What is a used car or motorcycle worth in Colombia, and what drives that price? This project answers both questions with data I collected myself by scraping two of the country's largest vehicle marketplaces, then cleaning it, modeling it and explaining the models.
 
 ## Summary
@@ -99,7 +101,7 @@ For cars, brand and model (39% of the SHAP importance) and age and mileage (34%)
 
 ## Interactive app
 
-The final models are served in a small Streamlit app: pick a car or motorcycle, fill in its details and get the estimated asking price, a typical error range taken from the test set and a chart of what pushes that particular price up or down (LightGBM's own SHAP values, summed back to the 17 input features). The interface is in Spanish, for the Colombian buyers and sellers it is meant for.
+The final models are served in a [small Streamlit app](https://used-car-price-colombia.streamlit.app): pick a car or motorcycle, fill in its details and get the estimated asking price, a typical error range taken from the test set and a chart of what pushes that particular price up or down (LightGBM's own SHAP values, summed back to the 17 input features). The interface is in Spanish, for the Colombian buyers and sellers it is meant for.
 
 ![App screenshot](outputs/figures/app_screenshot.png)
 
